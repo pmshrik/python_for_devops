@@ -1,0 +1,4 @@
+# Ignore virtual-environment files, but keep this project's Python scripts.
+*
+!.gitignore
+!*.py
